@@ -152,6 +152,7 @@
     <string name="media_video">동영상</string>
     <string name="media_selected_content_description">선택됨</string>
     <string name="media_folder_hint">CyanBridge에서 다운로드한 파일</string>
+    <string name="media_recognize_on_laptop">노트북에서 인식</string>
 
     <string name="sync_flow_title">동기화 흐름 선택</string>
     <string name="device_class_heycyan">HeyCyan</string>

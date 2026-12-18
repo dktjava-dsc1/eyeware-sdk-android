@@ -152,6 +152,7 @@
     <string name="media_video">Video</string>
     <string name="media_selected_content_description">Selezionato</string>
     <string name="media_folder_hint">File scaricati da CyanBridge</string>
+    <string name="media_recognize_on_laptop">Riconosci sul laptop</string>
 
     <string name="sync_flow_title">Scegli flusso di sincronizzazione</string>
     <string name="device_class_heycyan">HeyCyan</string>

@@ -68,6 +68,7 @@ fun SyncedMediaGalleryScreen(
     onOpenMedia: (SyncedMediaItem) -> Unit,
     onShareItems: (List<SyncedMediaItem>) -> Unit,
     onDeleteItems: (List<SyncedMediaItem>) -> Unit,
+    onRecognizeItem: ((SyncedMediaItem) -> Unit)? = null,
 ) {
     var selectedItems by remember { mutableStateOf<Set<SyncedMediaItem>>(emptySet()) }
 
@@ -110,6 +111,27 @@ fun SyncedMediaGalleryScreen(
                                 )
                             },
                         )
+                        if (selectedItems.size == 1 && !selectedItems.first().isVideo && onRecognizeItem != null) {
+                            DropdownMenuItem(
+                                text = {
+                                    Text(
+                                        stringResource(Res.string.media_recognize_on_laptop),
+                                        style = MaterialTheme.typography.bodyLarge,
+                                    )
+                                },
+                                onClick = {
+                                    onRecognizeItem(selectedItems.first())
+                                    selectedItems = emptySet()
+                                },
+                                leadingIcon = {
+                                    Icon(
+                                        imageVector = Icons.Outlined.ImageIcon,
+                                        contentDescription = null,
+                                        modifier = Modifier.padding(end = 8.dp),
+                                    )
+                                },
+                            )
+                        }
                         DropdownMenuItem(
                             text = { Text(stringResource(Res.string.media_delete), style = MaterialTheme.typography.bodyLarge) },
                             onClick = {

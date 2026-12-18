@@ -168,6 +168,7 @@
     <string name="media_video">Video</string>
     <string name="media_selected_content_description">Selected</string>
     <string name="media_folder_hint">Files downloaded by CyanBridge</string>
+    <string name="media_recognize_on_laptop">Recognize on laptop</string>
 
     <!-- Device and sync dialogs -->
     <string name="sync_flow_title">Choose sync flow</string>
